@@ -37,6 +37,11 @@ services:
         # block Rj - don't enable unless you understand the risks!
         JAMOVI_ALLOW_ARBITRARY_CODE: 'false'
 
+        # Force the UI and analysis results to English regardless of the
+        # browser's Accept-Language header (which otherwise picks fr.json and
+        # shows a French jamovi to students with a French browser locale).
+        JAMOVI_LANG: 'en'
+
         # classroom boxes must only see the modules baked into the image;
         # without this, R also searches the mounted user-modules dir
         JAMOVI_SUPPRESS_USER_MODULES: '1'
